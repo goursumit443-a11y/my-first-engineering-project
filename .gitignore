@@ -1,0 +1,4 @@
+*.exe
+*.class
+__pycache__/
+.venv/
